@@ -1,0 +1,24 @@
+# Starship prompt — https://starship.rs/config/
+# Kept deliberately lean: folder, Git, PHP version (handy with Herd), slow commands.
+
+add_newline = false
+
+format = """
+$directory\
+$git_branch\
+$git_status\
+$php\
+$cmd_duration\
+$line_break\
+$character"""
+
+[directory]
+truncation_length = 3
+truncate_to_repo = true
+
+[php]
+format = "[$symbol($version )]($style)"
+
+[cmd_duration]
+min_time = 2_000
+format = "[took $duration]($style) "
