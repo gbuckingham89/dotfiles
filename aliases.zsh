@@ -1,6 +1,7 @@
 # System
 alias flushdns="dscacheutil -flushcache && sudo killall -HUP mDNSResponder"
 alias ll="ls -la"
+alias history="fc -il 1"
 
 # App shortcuts
 alias phpstorm='open -a ~/Applications/JetBrains\ Toolbox/PhpStorm.app "`pwd`"'
@@ -9,9 +10,6 @@ alias phpstorm='open -a ~/Applications/JetBrains\ Toolbox/PhpStorm.app "`pwd`"'
 alias dotfiles="cd $DOTFILES"
 alias code="cd ~/Code"
 
-# MySQL
-alias mysqldump="/Users/Shared/DBngin/mysql/8.2/bin/mysqldump"
-
 # Laravel
 alias art="php artisan"
 alias horizon="php artisan horizon"
@@ -19,7 +17,7 @@ alias hw="php artisan horizon:watch"
 alias mf="php artisan migrate:fresh"
 alias mfs="php artisan migrate:fresh --seed"
 alias mfls="php artisan migrate:fresh && php artisan db:seed --class=LocalSeeder"
-alias test="php artisan test"
+alias t="php artisan test"
 alias teststop="php artisan test --stop-on-error --stop-on-failure"
 alias testp="php artisan test --parallel"
 alias ziggy="php artisan ziggy:generate"
@@ -57,7 +55,7 @@ alias gs="git status"
 alias ga="git add ."
 alias gc="git add . && git commit -m"
 alias gp="git push"
-alias gpf="git push --force"
+alias gpf="git push --force-with-lease"
 alias gpl="git pull"
 
 # Deployer
