@@ -51,3 +51,10 @@ done
 # Prompt
 eval "$(starship init zsh)"
 export PATH="$HOME/.local/bin:$PATH"
+
+# Lerd
+export PATH="/Users/george/.local/share/lerd/bin:$PATH"
+
+# Lerd completions
+fpath=(/Users/george/.local/share/zsh/site-functions $fpath)
+autoload -Uz compinit && compinit

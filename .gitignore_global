@@ -19,3 +19,8 @@ sftp-config.json
 .vagrant/
 .phpunit.result.cache
 .phpunit.cache
+
+# Lerd
+.lerd.yaml
+.node-version
+.php-version
